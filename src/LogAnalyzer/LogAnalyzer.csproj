@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>log-analyzer</AssemblyName>
+    <RootNamespace>LogAnalyzer</RootNamespace>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>log-analyzer</ToolCommandName>
+    <Version>0.1.0</Version>
+    <Description>Summarises errors in log files and finds sudden increases</Description>
+  </PropertyGroup>
+
+</Project>
